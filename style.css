@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+#image {
+    width: 60%;
+    height: 400px;
+    border: 5px solid #333;
+    margin: 20px auto;
+    background-color: #4CAF50;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    border-radius: 10px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.preview {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hiệu ứng khi được chọn bằng Tab hoặc di chuột */
+.preview:focus, .preview:hover {
+    border-color: #4CAF50;
+    outline: 4px solid #81c784;
+}

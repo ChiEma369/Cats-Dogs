@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog and Cat Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="addTabIndex()">
+    
+    <h1>Dog and Cat Photo Gallery</h1>
+    <h2>Explore our adorable four-legged friends</h2>
+
+    <div id="image">
+        Hover over an image below to display here.
+    </div>
+
+    <div class="gallery">
+        <img class="preview" alt="Happy Corgi dog" src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Cute orange kitten" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Silly Husky dog" src="https://images.unsplash.com/photo-1605568427561-40dd23c2acea?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Sleeping white cat" src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Funny Pug dog" src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Grey shorthair cat" src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+    
+        <img class="preview" alt="Gentle Golden Retriever" src="https://images.unsplash.com/photo-1537151608804-ea2f1faac396?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Scottish Fold cat with big eyes" src="https://images.unsplash.com/photo-1548247416-ec66f4900b2e?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Playful Beagle dog" src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Bengal cat with leopard spots" src="https://images.unsplash.com/photo-1513245543132-31f507417b26?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+        <img class="preview" alt="Fluffy white Samoyed dog" src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400&q=80" 
+        onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
